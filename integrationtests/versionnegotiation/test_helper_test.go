@@ -10,10 +10,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/quic-go/quic-go"
-	"github.com/quic-go/quic-go/integrationtests/tools"
-	"github.com/quic-go/quic-go/qlogwriter"
-	"github.com/quic-go/quic-go/testutils/simnet"
+	"github.com/SukkaLab/quic-go"
+	"github.com/SukkaLab/quic-go/integrationtests/tools"
+	"github.com/SukkaLab/quic-go/qlogwriter"
+	"github.com/SukkaLab/quic-go/testutils/simnet"
 
 	"github.com/stretchr/testify/require"
 )

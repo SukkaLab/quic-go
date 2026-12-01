@@ -8,8 +8,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/quic-go/quic-go"
-	"github.com/quic-go/quic-go/qlog"
+	"github.com/SukkaLab/quic-go"
+	"github.com/SukkaLab/quic-go/qlog"
 
 	"github.com/stretchr/testify/require"
 )

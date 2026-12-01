@@ -7,8 +7,8 @@ import (
 	"testing/synctest"
 	"time"
 
-	"github.com/quic-go/quic-go/internal/protocol"
-	"github.com/quic-go/quic-go/internal/udp"
+	"github.com/SukkaLab/quic-go/internal/protocol"
+	"github.com/SukkaLab/quic-go/internal/udp"
 
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"

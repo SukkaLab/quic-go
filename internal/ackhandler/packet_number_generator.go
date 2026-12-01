@@ -1,8 +1,8 @@
 package ackhandler
 
 import (
-	"github.com/quic-go/quic-go/internal/protocol"
-	"github.com/quic-go/quic-go/internal/utils"
+	"github.com/SukkaLab/quic-go/internal/protocol"
+	"github.com/SukkaLab/quic-go/internal/utils"
 )
 
 const (

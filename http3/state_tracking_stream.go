@@ -6,7 +6,7 @@ import (
 	"os"
 	"sync"
 
-	"github.com/quic-go/quic-go"
+	"github.com/SukkaLab/quic-go"
 )
 
 const streamDatagramQueueLen = 32

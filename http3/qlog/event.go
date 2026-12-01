@@ -3,9 +3,9 @@ package qlog
 import (
 	"time"
 
-	"github.com/quic-go/quic-go"
-	"github.com/quic-go/quic-go/qlogwriter"
-	"github.com/quic-go/quic-go/qlogwriter/jsontext"
+	"github.com/SukkaLab/quic-go"
+	"github.com/SukkaLab/quic-go/qlogwriter"
+	"github.com/SukkaLab/quic-go/qlogwriter/jsontext"
 )
 
 // EventSchema is the qlog event schema for HTTP/3

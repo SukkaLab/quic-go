@@ -15,11 +15,11 @@ import (
 	"testing/synctest"
 	"time"
 
-	"github.com/quic-go/quic-go"
-	"github.com/quic-go/quic-go/internal/protocol"
-	"github.com/quic-go/quic-go/internal/wire"
-	"github.com/quic-go/quic-go/testutils"
-	"github.com/quic-go/quic-go/testutils/simnet"
+	"github.com/SukkaLab/quic-go"
+	"github.com/SukkaLab/quic-go/internal/protocol"
+	"github.com/SukkaLab/quic-go/internal/wire"
+	"github.com/SukkaLab/quic-go/testutils"
+	"github.com/SukkaLab/quic-go/testutils/simnet"
 
 	"github.com/stretchr/testify/require"
 )

@@ -15,14 +15,14 @@ import (
 	"testing"
 	"time"
 
-	"github.com/quic-go/quic-go"
-	"github.com/quic-go/quic-go/http3"
-	"github.com/quic-go/quic-go/integrationtests/tools"
-	"github.com/quic-go/quic-go/internal/protocol"
-	"github.com/quic-go/quic-go/internal/wire"
-	"github.com/quic-go/quic-go/qlog"
-	"github.com/quic-go/quic-go/qlogwriter"
-	"github.com/quic-go/quic-go/testutils/events"
+	"github.com/SukkaLab/quic-go"
+	"github.com/SukkaLab/quic-go/http3"
+	"github.com/SukkaLab/quic-go/integrationtests/tools"
+	"github.com/SukkaLab/quic-go/internal/protocol"
+	"github.com/SukkaLab/quic-go/internal/wire"
+	"github.com/SukkaLab/quic-go/qlog"
+	"github.com/SukkaLab/quic-go/qlogwriter"
+	"github.com/SukkaLab/quic-go/testutils/events"
 
 	"github.com/stretchr/testify/require"
 )

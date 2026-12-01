@@ -7,15 +7,15 @@ import (
 	"fmt"
 	"math/rand/v2"
 
-	"github.com/quic-go/quic-go/internal/ackhandler"
-	"github.com/quic-go/quic-go/internal/handshake"
-	"github.com/quic-go/quic-go/internal/monotime"
-	"github.com/quic-go/quic-go/internal/protocol"
-	"github.com/quic-go/quic-go/internal/qerr"
-	"github.com/quic-go/quic-go/internal/udp"
-	"github.com/quic-go/quic-go/internal/wire"
-	"github.com/quic-go/quic-go/qlog"
-	"github.com/quic-go/quic-go/qlogwriter"
+	"github.com/SukkaLab/quic-go/internal/ackhandler"
+	"github.com/SukkaLab/quic-go/internal/handshake"
+	"github.com/SukkaLab/quic-go/internal/monotime"
+	"github.com/SukkaLab/quic-go/internal/protocol"
+	"github.com/SukkaLab/quic-go/internal/qerr"
+	"github.com/SukkaLab/quic-go/internal/udp"
+	"github.com/SukkaLab/quic-go/internal/wire"
+	"github.com/SukkaLab/quic-go/qlog"
+	"github.com/SukkaLab/quic-go/qlogwriter"
 )
 
 var errNothingToPack = errors.New("nothing to pack")

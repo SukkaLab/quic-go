@@ -14,9 +14,9 @@ import (
 	"golang.org/x/net/http/httpguts"
 
 	"github.com/quic-go/qpack"
-	"github.com/quic-go/quic-go"
-	"github.com/quic-go/quic-go/http3/qlog"
-	"github.com/quic-go/quic-go/qlogwriter"
+	"github.com/SukkaLab/quic-go"
+	"github.com/SukkaLab/quic-go/http3/qlog"
+	"github.com/SukkaLab/quic-go/qlogwriter"
 )
 
 type qpackError struct{ err error }
